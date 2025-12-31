@@ -1,44 +1,47 @@
+/* THEME TOGGLE */
+const toggle = document.getElementById("theme-toggle");
+toggle.onclick = () => {
+  document.body.classList.toggle("dark-mode");
+  document.body.classList.toggle("light-mode");
 
-// ===============================
-// THEME TOGGLE FUNCTIONALITY
-// ===============================
+  toggle.textContent = document.body.classList.contains("dark-mode")
+    ? "☀ Light Mode"
+    : "🌙 Dark Mode";
+};
 
-console.log("✅ JavaScript connected successfully!");
+/* SMOOTH SCROLL WITH OFFSET */
+const navLinks = document.querySelectorAll(".nav-links a, .hero-buttons a");
 
-const body = document.querySelector("body");
-const toggleButton = document.querySelector("#theme-toggle");
+navLinks.forEach(link => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    const targetId = link.getAttribute("href");
+    const targetSection = document.querySelector(targetId);
 
-// Function to toggle themes
-function toggleTheme() {
-  if (body.classList.contains("dark-mode")) {
-    body.classList.remove("dark-mode");
-    body.classList.add("light-mode");
-    toggleButton.textContent = "🌙 Dark Mode";
-  } else {
-    body.classList.remove("light-mode");
-    body.classList.add("dark-mode");
-    toggleButton.textContent = "☀ Light Mode";
-  }
+    if (targetSection) {
+      const offset = targetId === "#projects" ? 100 : 80; // Extra space for View Projects
+      const targetPosition = targetSection.getBoundingClientRect().top + window.pageYOffset - offset;
 
-  // Save preference in localStorage
-  const currentTheme = body.classList.contains("dark-mode") ? "dark" : "light";
-  localStorage.setItem("theme", currentTheme);
-}
-
-// Apply saved theme on page load
-document.addEventListener("DOMContentLoaded", () => {
-  const savedTheme = localStorage.getItem("theme");
-
-  if (savedTheme === "dark") {
-    body.classList.add("dark-mode");
-    body.classList.remove("light-mode");
-    toggleButton.textContent = "☀ Light Mode";
-  } else {
-    body.classList.add("light-mode");
-    body.classList.remove("dark-mode");
-    toggleButton.textContent = "🌙 Dark Mode";
-  }
-
-  // Attach listener after confirming element exists
-  toggleButton.addEventListener("click", toggleTheme);
+      window.scrollTo({
+        top: targetPosition,
+        behavior: "smooth"
+      });
+    }
+  });
 });
+
+/* HERO REVEAL ANIMATION */
+window.addEventListener("load", () => {
+  const heroContent = document.querySelector(".hero-content");
+  if (heroContent) {
+    heroContent.classList.add("reveal-active");
+  }
+});
+
+/* FORM SUBMIT */
+document.getElementById("contact-form")?.addEventListener("submit", (e) => {
+  e.preventDefault();
+  document.getElementById("form-status").textContent = "Message sent successfully! 🚀";
+  document.getElementById("contact-form").reset();
+});
+

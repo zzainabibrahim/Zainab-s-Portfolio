@@ -1,93 +1,204 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Zainab Ibrahim | Portfolio</title>
-  <link rel="stylesheet" href="styles/main.css" />
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/main.css"/>
 </head>
 
 <body class="light-mode">
-  <header>
-    <nav>
+
+  
+<header>
+  <nav>
+    <div class="logo-container">
+      <i class="fas fa-laptop-medical"></i>
       <h1 class="logo">Zainab Ibrahim</h1>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button id="theme-toggle" class="theme-toggle">Dark Mode</button>
-    </nav>
-  </header>
-
-  <main>
-    <!-- ABOUT SECTION -->
-    <section id="about" class="about-section card">
-      <div class="about-content">
-        <img src="src/git profile.jpg" alt="profile" class="profile-pic" />
-        <div class="about-text">
-          <h2>About Me</h2>
-          <p>
-            Hi, I’m <strong>Zainab Ibrahim</strong><br> A Biomedical Technology undergraduate passionate about integrating 
-            <em>healthcare innovation</em> and <em>digital technology</em> to create meaningful solutions that improve lives. 
-            I enjoy designing clean, creative digital interfaces and exploring new ways technology can empower wellness.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="projects-section">
-      <h2>Featured Projects</h2>
-      <div class="project-grid">
-        <div class="project-card">
-          <h3>Sample Project 1</h3>
-          <p>A simple webpage using HTML and CSS showcasing responsive structure.</p>
-        </div>
-        <div class="project-card">
-          <h3>Sample Project 2</h3>
-          <p>A responsive design demo optimized for mobile and desktop views.</p>
-        </div>
-        <div class="project-card">
-          <h3>Healthcare Dashboard</h3>
-          <p>An interactive dashboard prototype for patient monitoring and data visualization.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="contact-section card">
-      <h2>Get In Touch</h2>
-      <div class="contact-flex">
-        <form id="contact-form">
-          <label for="name">Full Name:</label>
-          <input type="text" id="name" name="name" required minlength="4" maxlength="20" />
-
-          <label for="email">Email:</label>
-          <input type="email" id="email" name="email" required />
-
-          <label for="message">Message:</label>
-          <textarea id="message" name="message" rows="4" required></textarea>
-
-          <button type="submit">Send Message</button>
-        </form>
     </div>
-    </section>
-    <section>   
-        <div class="contact-info">
-          <p>Let’s connect! You can reach me at:</p>
-          <a href="mailto:zzainabibrahim31@gmail.com">📧 zzainabibrahim31@gmail.com</a><br />
-          <a href="https://github.com/zzainabibrahim" target="_blank">💻 GitHub</a>
-        </div>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO / ABOUT SECTION -->
+<section id="about" class="hero-section">
+  <div class="about-bg" aria-hidden="true">
+    <!-- Small decorative ECG (top-left) -->
+    <div class="mini-ecg" aria-hidden="true">
+      <svg class="mini-ecg-svg" viewBox="0 0 200 40" role="img" aria-hidden="true">
+        <path class="mini-ecg-line" d="M0 20 L26 20 L34 10 L42 30 L50 20 L86 20 L94 8 L102 28 L110 20 L200 20" />
+      </svg>
+      <!-- small heart attached to ECG -->
+      <svg class="mini-heart" viewBox="0 0 32 29" role="img" aria-hidden="true">
+        <path d="M23.6 2.6c-2.5 0-4.7 1.6-5.6 3.8-.9-2.2-3.1-3.8-5.6-3.8-3.2 0-5.8 2.6-5.8 5.8 0 7.8 11.4 12.8 11.4 12.8s11.4-5 11.4-12.8c0-3.2-2.6-5.8-5.8-5.8z"/>
+      </svg>
+    </div>
+
+
+
+
+  </div>
+  <div class="hero-container">
+    <div class="profile-wrapper-large">
+      <img src="src/git profile.jpg" alt="Zainab Ibrahim" />
+    </div>
+
+       
+
+    <div class="hero-content">
+      <h1>Hello! I am<span>Zainab Ibrahim</span></h1>
+      <h2>Biomedical Technology UG</h2>
+      <p>
+        I design and build user-centered digital solutions that connect healthcare and technology. I specialize in web development, UI/UX design, and medical data visualization.
+      
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-secondary">Get In Touch</a>
       </div>
-    </section>
-  </main>
+    </div>
+  </div>
+</section>
 
-  <footer>
-    <p>&copy; 2025 Zainab Ibrahim. All rights reserved.</p>
-  </footer>
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <h2><i class="fa fa-graduation-cap"></i> Education</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div class="timeline-content">
+        <h3>BSc (Hons) in Biomedical Technology(UG)</h3>
+        <span class="date">2022 – Present</span>
+        <p class="university">GWUIM</p>
+        <p>Specializing in medical instrumentation and healthcare technology integration. Coursework includes Biomedical Signal Processing, Medical Imaging, and Healthcare Information Systems.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
+      <div class="timeline-content">
+        <h3>Advanced cert in Bio Informatics</h3>
+        <span class="date">2025</span>
+        <p class="university">University of Ruhuna</p>
+        <p>With practical exposure to biological data and analysis and healthcare applications.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon"><i class="fas fa-school"></i></div>
+      <div class="timeline-content">
+        <h3>Diploma in IT</h3>
+        <span class="date">2022-2023</span>
+        <p class="university">ICBT Campus</p>
+        <p> Completed comprehensive course covering HTML,CSS,JavaScript and responsive design principles.Built multiple projects including a healthcare dashboard and paatient monitoring interface.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <script src="scripts/main.js"></script>
+<!-- SKILLS -->
+<section id="skills" class="section card">
+  <h2><i class="fa fa-code"></i> Skills</h2>
+  <div class="skills-container">
+    <div class="skill-category">
+      <h3><i class="fas fa-code"></i> Technical Skills</h3>
+      <div class="skill-item"><span>HTML5 & CSS3</span><div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div><span class="percentage">90%</span></div></div>
+      <div class="skill-item"><span>JavaScript</span><div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div><span class="percentage">80%</span></div></div>
+      <div class="skill-item"><span>UI/UX Design</span><div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div><span class="percentage">85%</span></div></div>
+      <div class="skill-item"><span>Responsive Design</span><div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div><span class="percentage">95%</span></div></div>
+    </div>
+    <div class="skill-category">
+      <h3><i class="fas fa-heartbeat"></i> Biomedical Skills</h3>
+      <div class="skill-item"><span>Medical Instrumentation</span><div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div><span class="percentage">85%</span></div></div>
+      <div class="skill-item"><span>Healthcare Technology</span><div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div><span class="percentage">90%</span></div></div>
+      <div class="skill-item"><span>Biomedical Data Analysis</span><div class="progress-bar"><div class="progress-fill" style="width: 75%;"></div><span class="percentage">75%</span></div></div>
+      <div class="skill-item"><span>Patient Monitoring Systems</span><div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div><span class="percentage">80%</span></div></div>
+    </div>
+    <div class="skill-category">
+      <h3><i class="fas fa-users"></i> Soft Skills</h3>
+      <div class="skill-item"><span>Problem Solving</span><div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div><span class="percentage">95%</span></div></div>
+      <div class="skill-item"><span>Team Collaboration</span><div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div><span class="percentage">90%</span></div></div>
+      <div class="skill-item"><span>Communication</span><div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div><span class="percentage">85%</span></div></div>
+      <div class="skill-item"><span>Project Management</span><div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div><span class="percentage">80%</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2><i class="fa fa-briefcase"></i> Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+      <h3>Healthcare Dashboard</h3>
+      <p>An interactive dashboard prototype for patient monitoring and data visualization with real-time health metrics.</p>
+    </div>
+    <div class="project-card">
+      <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
+      <h3>MedTrack App</h3>
+      <p>A mobile application for medication reminders and health tracking with intuitive UI designed for elderly users.</p>
+    </div>
+    <div class="project-card">
+      <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+      <h3>BioSignal Analyzer</h3>
+      <p>A web-based tool for analyzing biomedical signals with filtering and visualization capabilities for research purposes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2 class="contact-title">Get In Touch</h2>
+  <div class="contact-container">
+    <div class="contact-info">
+      <div class="contact-item"><div class="contact-icon"><i class="fas fa-envelope"></i></div><div class="contact-text"><h4>Email</h4><p><a href="mailto:zzainabibrahim31@gmail.com">zzainabibrahim31@gmail.com</a></p></div></div>
+      <div class="contact-item"><div class="contact-icon"><i class="fas fa-phone"></i></div><div class="contact-text"><h4>Phone</h4><p>0766479542</p></div></div>
+      <div class="contact-item"><div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div><div class="contact-text"><h4>Location</h4><p>Gampaha Wickramarachchi University of Indigenous Medicine, Yakkala</p></div></div>
+      <div class="contact-item"><div class="contact-icon"><i class="fab fa-github"></i></div><div class="contact-text"><h4>GitHub</h4><p><a href="https://github.com/zzainabibrahim" target="_blank">github.com/zzainabibrahim</a></p></div></div>
+      <div class="contact-item"><div class="contact-icon"><i class="fab fa-linkedin-in"></i></div><div class="contact-text"><h4>LinkedIn</h4><p><a href="https://www.linkedin.com/in/zainab-ibrahim-950758375" target="_blank">linkedin.com/in/zainab-ibrahim-950758375</a></p></div></div>
+    </div>
+    <div class="contact-form">
+      <form id="contact-form">
+        <div class="form-group"><label>Full Name</label><input type="text" name="name" required /></div>
+        <div class="form-group"><label>Email</label><input type="email" name="email" required /></div>
+        <div class="form-group"><label>Subject</label><input type="text" name="subject" required /></div>
+        <div class="form-group"><label>Message</label><textarea name="message" rows="5" required></textarea></div>
+        <button type="submit" class="send-btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+        <p id="form-status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-container">
+    <div class="social-icons">
+      <a href="https://github.com/zzainabibrahim" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/zainab-ibrahim-950758375" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="mailto:zzainabibrahim31@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+    <p class="copyright">© 2025 Zainab Ibrahim. All rights reserved.</p>
+    <p class="tagline">Bridging Healthcare and Technology</p>
+  </div>
+</footer>
+
+<script src="scripts/main.js"></script>
 </body>
 </html>
